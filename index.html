@@ -2,6 +2,13 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mis herramientas</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0e1b20">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Herramientas">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef2f3;--card:#fff;--tx:#12303a;--mu:#5d7279;--ac:#0f5a6e;--bd:#d5dfe2;color-scheme:light}
@@ -92,4 +99,5 @@ $("#gb").onclick=()=>pform(null,d=>{mk(d);home()});
 $("#gp").onclick=()=>{need();pasteS()};
 $("#gf").onchange=()=>{const f=$("#gf").files[0];if(!f)return;need();const r=new FileReader();r.onload=()=>rest(r.result);r.readAsText(f)};
 home();
-</script></body></html>
+</script><script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("service-worker.js").catch(function(){})})}</script>
+</body></html>
