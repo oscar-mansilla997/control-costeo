@@ -1,14 +1,14 @@
 {
-  "name": "Costeo — control de costos y precios",
-  "short_name": "Costeo",
-  "description": "Cargá tus ingredientes con su precio, armá productos y calculá costo, margen y precio de venta.",
+  "name": "Mis herramientas",
+  "short_name": "Herramientas",
+  "description": "Finanzas, costeo, calculadoras, agenda, lista de compras y dividir gastos.",
   "start_url": ".",
   "scope": ".",
   "id": "costeo-app",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#F6F4EC",
-  "theme_color": "#20261F",
+  "background_color": "#0e1b20",
+  "theme_color": "#0e1b20",
   "icons": [
     {
       "src": "icon-192.png",
